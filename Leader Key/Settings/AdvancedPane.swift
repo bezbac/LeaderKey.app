@@ -146,6 +146,7 @@ struct AdvancedPane: View {
       }
       Settings.Section(title: "Other") {
         Defaults.Toggle("Show Leader Key in menubar", key: .showMenuBarIcon)
+        Defaults.Toggle("Disable animations", key: .disableAnimations)
         VStack(alignment: .leading, spacing: 4) {
           Defaults.Toggle(
             "Force English keyboard layout", key: .forceEnglishKeyboardLayout)
